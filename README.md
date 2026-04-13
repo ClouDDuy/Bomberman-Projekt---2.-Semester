@@ -1,2 +1,3 @@
-# Bomberman-Projekt---2.-Semester
-Pflichpraktikum - Erstellung von Bomberman im 2er Team
+# Bomberman-Project---2.-Semester
+# Groupproject with another fellow student
+# https://github.com/mlrlouis
